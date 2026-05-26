@@ -1,0 +1,4 @@
+Enter a topic: data science
+
+Generated Text:
+data science extracts useful insights from data and helps organizations make better decisions
